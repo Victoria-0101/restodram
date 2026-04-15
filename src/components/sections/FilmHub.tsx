@@ -26,24 +26,25 @@ const films: FilmItem[] = [
     description: "A cinematic redemption story exploring the battle between integrity and worldly influence. After a tragic choice leads to a life-altering accident, a young girl must learn to pick up the broken pieces and find a new beginning through faith.",
     videoUrl: "https://www.youtube.com/watch?v=H9kG5BGFYq0" // Updated to https
   },
-  {
-    id: "echoes-of-grace",
-    title: "Echoes of Grace",
-    type: "Spirit-filled Movies",
-    category: "Discipleship",
-    duration: "18m",
-    description: "A call to total surrender and intimacy with Christ.",
-    videoUrl: "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
-  },
-  {
-    id: "street-altercall",
-    title: "Street Altar Call",
-    type: "Street Drama Skits",
-    category: "Evangelism",
-    duration: "7m",
-    description: "Open-air drama skit that ministers hope to passersby.",
-    videoUrl: "https://www.w3schools.com/html/mov_bbb.mp4",
-  },
+   {
+      id: "edge-effort-that-bleeds",
+      title: "EDGE (Effort That Bleeds)",
+      type: "Spirit-filled Movies",
+      category: "Wisdom & Preparation",
+      duration: "3:41",
+      description: "A powerful message on why sharpened wisdom saves more time than blunt strength. Retreat is not defeat; it is preparation.",
+      videoUrl: "https://www.youtube.com/watch?v=FAcPjmqcWac",
+    },
+    {
+      id: "my-light-restodram",
+      title: "MY LIGHT",
+      type: "Short Film",
+      category: "Spiritual Growth",
+      duration: "5:12",
+      description: "A profound message on the danger of living outside the Word of God. Activities and service are good, but alignment with the Word is what keeps your light burning in a dark world.",
+      videoUrl: "https://www.youtube.com/watch?v=lH6rg5KKeTU",
+      thumbnail: "https://i.ytimg.com/vi/lH6rg5KKeTU/maxresdefault.jpg"
+    },
   {
     id: "school-revival-sketch",
     title: "School Revival Sketch",
