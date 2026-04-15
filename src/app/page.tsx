@@ -1,4 +1,4 @@
-import { BookingSection } from "@/components/sections/BookingSection";
+import { ContactSection } from "@/components/sections/ContactSection"; // Updated
 import { FilmHub } from "@/components/sections/FilmHub";
 import { Navbar } from "@/components/layout/Navbar";
 import { Hero } from "@/components/sections/Hero";
@@ -15,16 +15,16 @@ export default function Home() {
         <MinistryPillars />
         <FilmHub />
         <OutreachImpact />
-
         <ImpactCounter />
-        <BookingSection />
+        <ContactSection /> 
       </main>
       <footer className="border-t border-white/10 py-10">
         <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col gap-2 text-sm text-white/60 sm:flex-row sm:items-center sm:justify-between">
             <div>
-              <span className="text-[#D4AF37]">RESTODRAM INT&apos;L</span> — The
-              Illuminator
+            <div>
+  <span className="text-[#D4AF37]">RESTODRAM INT&apos;L</span>
+</div>
             </div>
             <div>© {new Date().getFullYear()} All rights reserved.</div>
           </div>

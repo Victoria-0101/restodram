@@ -48,7 +48,7 @@ export function MinistryPillars() {
             Ministry Pillars
           </div>
           <h2 className="mt-3 text-balance text-3xl font-semibold tracking-tight text-white sm:text-4xl">
-            The Illuminator is built on three pillars
+            Restoration Drama Ministry is built on three pillars
           </h2>
           <p className="mt-4 text-pretty text-base leading-7 text-white/70">
             We combine the Word with cinematic drama and hands-on outreach—so the

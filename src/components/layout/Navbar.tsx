@@ -1,12 +1,11 @@
 import Image from "next/image";
 import Link from "next/link";
-import { Film, Flame, MapPin, Sparkles } from "lucide-react";
-
+import { Film, MessageSquare, MapPin, Sparkles } from "lucide-react";
 const nav = [
   { href: "#film-hub", label: "Film Hub", icon: Film },
   { href: "#outreach", label: "Outreach", icon: MapPin },
   { href: "#impact", label: "Impact", icon: Sparkles },
-  { href: "#booking", label: "Book Us", icon: Flame },
+  {href: "#contact", label: "Contact Us", icon: MessageSquare},
 ] as const;
 
 export function Navbar() {
@@ -32,9 +31,7 @@ export function Navbar() {
               <span className="text-sm font-semibold tracking-wide text-white">
                 RESTODRAM INT&apos;L
               </span>
-              <span className="hidden text-sm text-white/60 sm:inline">
-                The Illuminator
-              </span>
+              
             </Link>
 
             <nav className="hidden items-center gap-1 md:flex">
