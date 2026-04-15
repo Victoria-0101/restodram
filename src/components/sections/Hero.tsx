@@ -86,7 +86,7 @@ export function Hero() {
                 <ArrowRight className="h-4 w-4" />
               </a>
               <a
-                href="#booking"
+                href="#contact"
                 className="inline-flex items-center justify-center gap-2 rounded-xl border border-white/15 bg-black/40 px-5 py-3 text-sm font-semibold text-white/90 backdrop-blur transition hover:bg-white/5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4AF37]/60 illuminator-ring"
               >
                 Invite us to minister
