@@ -14,7 +14,7 @@ const pillars = [
     title: "Drama",
     icon: Drama,
     description:
-      "Cinematic skits and spirit-filled movies crafted with excellence for real transformation.",
+      "Cinematic drama and spirit-filled movies crafted with excellence for real transformation.",
   },
   {
     title: "Outreach",

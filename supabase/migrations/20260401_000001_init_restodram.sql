@@ -8,7 +8,7 @@ create extension if not exists pgcrypto;
 do $$
 begin
   if not exists (select 1 from pg_type where typname = 'film_type') then
-    create type public.film_type as enum ('spirit_filled_movie', 'street_drama_skit');
+    create type public.film_type as enum ('spirit_filled_movie', 'drama','outreach');
   end if;
   if not exists (select 1 from pg_type where typname = 'outreach_type') then
     create type public.outreach_type as enum ('village_outreach', 'secondary_school_mission', 'street_crusade');

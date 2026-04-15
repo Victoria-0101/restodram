@@ -4,7 +4,7 @@ import { useMemo, useState } from "react";
 import { motion } from "framer-motion";
 import { Play, Search, X } from "lucide-react";
 
-type FilmType = "Spirit-filled Movies" | "Street Drama Skits";
+type FilmType = "Spirit-filled Movies" | "Drama"  | "Outreach";
 
 type FilmItem = {
   id: string;
@@ -14,19 +14,20 @@ type FilmItem = {
   duration: string;
   description: string;
   videoUrl: string;
+  thumbnail: string;
 };
-
 const films: FilmItem[] = [
-  {
-    id: "light-bearers",
-    title: "DINAH — A Practical and Biblical Life Analysis of Jacob’s Only Daughter",
-    type: "Spirit-filled Movies",
-    category: "Salvation",
-    duration: "1h 5m",
-    description: "A cinematic redemption story exploring the battle between integrity and worldly influence. After a tragic choice leads to a life-altering accident, a young girl must learn to pick up the broken pieces and find a new beginning through faith.",
-    videoUrl: "https://www.youtube.com/watch?v=H9kG5BGFYq0" // Updated to https
-  },
-   {
+    {
+      id: "dinah-full-movie",
+      title: "DINAH — A Practical and Biblical Life Analysis",
+      type: "Spirit-filled Movies",
+      category: "Salvation",
+      duration: "1h 5m",
+      description: "A cinematic redemption story exploring the battle between integrity and worldly influence. After a tragic choice, a young girl finds a new beginning through faith.",
+      videoUrl: "https://www.youtube.com/watch?v=H9kG5BGFYq0",
+      thumbnail: "https://i.ytimg.com/vi/H9kG5BGFYq0/maxresdefault.jpg"
+    },
+    {
       id: "edge-effort-that-bleeds",
       title: "EDGE (Effort That Bleeds)",
       type: "Spirit-filled Movies",
@@ -34,32 +35,55 @@ const films: FilmItem[] = [
       duration: "3:41",
       description: "A powerful message on why sharpened wisdom saves more time than blunt strength. Retreat is not defeat; it is preparation.",
       videoUrl: "https://www.youtube.com/watch?v=FAcPjmqcWac",
+      thumbnail: "https://i.ytimg.com/vi/FAcPjmqcWac/maxresdefault.jpg"
     },
     {
       id: "my-light-restodram",
       title: "MY LIGHT",
-      type: "Short Film",
+      type: "Spirit-filled Movies",
       category: "Spiritual Growth",
       duration: "5:12",
-      description: "A profound message on the danger of living outside the Word of God. Activities and service are good, but alignment with the Word is what keeps your light burning in a dark world.",
+      description: "A profound message on the danger of living outside the Word of God. Alignment with the Word keeps your light burning in a dark world.",
       videoUrl: "https://www.youtube.com/watch?v=lH6rg5KKeTU",
       thumbnail: "https://i.ytimg.com/vi/lH6rg5KKeTU/maxresdefault.jpg"
     },
-  {
-    id: "school-revival-sketch",
-    title: "School Revival Sketch",
-    type: "Street Drama Skits",
-    category: "Youth",
-    duration: "9m",
-    description: "Campus-focused drama on identity, purpose, and repentance.",
-    videoUrl: "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
-  },
-];
+    {
+      id: "outreach-secondary-school",
+      title: "Secondary School Outreach",
+      type: "Outreach",
+      category: "Youth Empowerment",
+      duration: "1:43",
+      description: "Helping the youth realize their identity in Christ. When you know who you are, you know the kind of friends to keep. Decision decides destiny.",
+      videoUrl: "https://www.youtube.com/watch?v=KZ76bzMMM1k",
+      thumbnail: "https://i.ytimg.com/vi/KZ76bzMMM1k/maxresdefault.jpg"
+    },
+    {
+      id: "soul-reviving-stage-drama",
+      title: "Soul Reviving Stage Drama",
+      type: "Drama",
+      category: "Spiritual Warfare",
+      duration: "15:01",
+      description: "A powerful theatrical performance using high-impact acting to convey a message of spiritual revival and divine alignment.",
+      videoUrl: "https://www.youtube.com/watch?v=XQAhPdwZIJI",
+      thumbnail: "https://i.ytimg.com/vi/XQAhPdwZIJI/maxresdefault.jpg"
+    },
+    {
+      id: "dinah-trailer",
+      title: "DINAH (Official Trailer)",
+      type: "Drama",
+      category: "Drama / Family",
+      duration: "0:57",
+      description: "A compelling story about choice and identity. 'I will never allow the ugly marriage of my parents to ruin the beauty of my destiny.'",
+      videoUrl: "https://www.youtube.com/watch?v=6uPKYietZWc",
+      thumbnail: "https://i.ytimg.com/vi/6uPKYietZWc/maxresdefault.jpg"
+    }
+  ];
 
 const tabs: Array<FilmType | "All"> = [
   "All",
   "Spirit-filled Movies",
-  "Street Drama Skits",
+  "Drama",
+  "Outreach",
 ];
 
 // Helper to check if URL is YouTube
@@ -79,7 +103,7 @@ const getYouTubeEmbedUrl = (url: string) => {
 export function FilmHub() {
   const [query, setQuery] = useState("");
   const [activeTab, setActiveTab] = useState<FilmType | "All">("All");
-  const [selectedFilm, setSelectedFilm] = useState<FilmItem | null>(null);
+  const [selectedFilm, setSelectedFilm] = useState< | null>(null);
 
   const visibleFilms = useMemo(() => {
     return films.filter((film) => {
@@ -102,7 +126,7 @@ export function FilmHub() {
             Cinematic Film Hub
           </div>
           <h2 className="mt-3 text-balance text-3xl font-semibold tracking-tight text-white sm:text-4xl">
-            Netflix-inspired portal for spirit-filled stories
+          A premium streaming portal for gospel drama
           </h2>
           <p className="mt-4 text-pretty text-base leading-7 text-white/70">
             Browse categories, search content, and preview through an immersive player modal.
@@ -151,10 +175,12 @@ export function FilmHub() {
               className="group overflow-hidden rounded-2xl border border-white/10 bg-black/40 text-left backdrop-blur transition hover:border-[#D4AF37]/30"
             >
               <div className="relative h-44 w-full overflow-hidden">
-                <div
-                  className="absolute inset-0 bg-cover bg-center transition duration-500 group-hover:scale-105"
-                  style={{ backgroundImage: "url('/restodram-logo.png')" }}
-                />
+              <div
+  className="absolute inset-0 bg-cover bg-center transition duration-500 group-hover:scale-105"
+  style={{ 
+    backgroundImage: `url(${film.thumbnail || 'https://images.unsplash.com/photo-1485846234645-a62644f84728?q=80&w=2059&auto=format&fit=crop'})` 
+  }}
+/>
                 <div className="absolute inset-0 bg-gradient-to-t from-black via-black/45 to-transparent" />
                 <div className="absolute left-3 top-3 rounded-full border border-white/20 bg-black/50 px-2 py-1 text-xs text-white/85">
                   {film.type}

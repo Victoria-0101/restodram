@@ -66,7 +66,7 @@ export function Hero() {
               transition={{ duration: 0.8, ease: "easeOut", delay: 0.12 }}
               className="mt-6 max-w-2xl text-pretty text-lg leading-8 text-white/75"
             >
-              Spirit-filled movies, street drama skits, and outreach missions that
+              Spirit-filled movies, drama , and outreach missions that
               turn hearts to Christ—through the Word, Drama, and Outreach.
             </motion.p>
 
@@ -103,7 +103,7 @@ export function Hero() {
             >
               {[
                 { label: "Spirit-filled Movies", value: "Cinematic" },
-                { label: "Street Drama Skits", value: "Evangelism" },
+                { label: "Drama", value: "Evangelism" },
                 { label: "Outreach Missions", value: "Impact" },
               ].map((item) => (
                 <div

@@ -9,7 +9,7 @@ import { Plus, Search } from "lucide-react";
 type Film = {
   id: string;
   title: string;
-  type: "spirit_filled_movie" | "street_drama_skit";
+  type: "spirit_filled_movie" | "Drama" | "Outreach";
   category: string | null;
   video_url: string;
   thumbnail: string | null;
@@ -18,7 +18,7 @@ type Film = {
 };
 
 function typeLabel(t: Film["type"]) {
-  return t === "spirit_filled_movie" ? "Spirit-filled Movie" : "Street Drama Skit";
+  return t === "spirit_filled_movie" ? "Spirit-filled Movie" : " Drama" : " Outreach" ;
 }
 
 export default function AdminFilmsPage() {
