@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "RESTODRAM INT'L — The Illuminator",
+    name: "RESTODRAM INT'L",
     short_name: "RESTODRAM",
     description:
       "Bringing Light to a dark generation through Word, Drama, and Outreach.",

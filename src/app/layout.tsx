@@ -14,7 +14,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "RESTODRAM INT'L — The Illuminator",
+  title: "RESTODRAM INT'L",
   description:
     "Bringing Light to a dark generation through Word, Drama, and Outreach.",
   manifest: "/manifest.webmanifest",
